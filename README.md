@@ -28,7 +28,7 @@ It supports **Ollama, OpenAI, and Anthropic**, allowing developers to choose bet
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/commit-buddy.git
+git clone https://github.com/janfrielinghaus89/commit-buddy.git
 cd commit-buddy
 ```
 
@@ -133,6 +133,10 @@ Möchtest du diesen Commit-Vorschlag nutzen? [j/n] (n):
 Enter `j` to create the Git commit, or `n` to cancel.
 
 Commit-Buddy only commits changes already staged in Git. It does not automatically stage additional files.
+
+## Agent skill
+
+Use the standalone [Commit-Buddy agent skill](skills/commit-buddy/SKILL.md) with a skills-compatible coding agent that has local Git access. It proposes Conventional Commits and atomic commit groups without staging or committing changes, and uses the host agent rather than a separate model API. See [skill usage and acceptance scenarios](skills/README.md). The host agent's own data handling still applies.
 
 ## Safety and limitations
 
