@@ -8,10 +8,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "commit-buddy" / "SKILL.md"
-RAW = (
-    "git --no-pager diff --cached --raw --no-abbrev --no-renames "
-    "--no-ext-diff --no-textconv --"
-).split()
+RAW = [
+    "git",
+    "--no-pager",
+    "diff",
+    "--cached",
+    "--raw",
+    "--no-abbrev",
+    "--no-renames",
+    "--no-ext-diff",
+    "--no-textconv",
+    "--",
+]
 
 
 def git(repo, *args):
