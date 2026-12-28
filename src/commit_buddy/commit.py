@@ -44,7 +44,7 @@ def validate_commit_message(message: str) -> str:
             "The AI provider returned an empty commit message."
         )
 
-    if "\n" in message or "\r" in message:
+    if len(message.splitlines()) != 1:
         raise InvalidCommitMessageError(
             "Commit messages must contain exactly one line."
         )
